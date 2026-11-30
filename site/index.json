@@ -87,15 +87,15 @@
       },
       "versions": [
         {
-          "version": "0.3.1",
-          "publishTimestamp": 1795971080,
+          "version": "0.4.0",
+          "publishTimestamp": 1796007070,
           "engines": {
             "dsh": ">=0.2.2-rc.5"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/Bao-Gun/dsh-upgrade.git",
-            "commit": "4a938ce8d5a80a612859b35ec444da01b60d0a06"
+            "commit": "ce12afa1144c9808cc8a809f2a977274cdc97c93"
           }
         }
       ]
