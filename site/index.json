@@ -48,14 +48,14 @@
       "versions": [
         {
           "version": "0.2.2",
-          "publishTimestamp": 1796142105,
+          "publishTimestamp": 1796225598,
           "engines": {
             "dsh": ">=0.2.2-rc.5"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/Bao-Gun/dsh-restart.git",
-            "commit": "215b55afd70c17759bf551b419f8524557f5132e"
+            "commit": "dcd0d3f783183769a19b70e6df1d60b895df062e"
           }
         }
       ]
@@ -87,15 +87,15 @@
       },
       "versions": [
         {
-          "version": "0.4.1",
-          "publishTimestamp": 1796142077,
+          "version": "0.4.2",
+          "publishTimestamp": 1797263484,
           "engines": {
             "dsh": ">=0.2.2-rc.5"
           },
           "source": {
             "type": "git",
             "url": "https://github.com/Bao-Gun/dsh-upgrade.git",
-            "commit": "31545b73cedf1bce142c25d543e98c6707bf2713"
+            "commit": "216e68156a055a95aeae58b3d35b3b522cf29eb2"
           }
         }
       ]
